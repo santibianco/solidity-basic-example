@@ -133,7 +133,7 @@ Foundry creates `out/` (compiled contracts), `cache/` and `broadcast/` (deployme
 
 To deploy to a public test network, read Foundry's guides to [deploying contracts](https://www.getfoundry.sh/guides/deploying-contracts) and [managing keys](https://www.getfoundry.sh/guides/best-practices/key-management). Use a new account, and never put its private key in a command or a file.
 
-The original 2019 version, built with Truffle, Ganache and web3.js, is under the [`truffle-2019`](https://github.com/santibianco/solidity-basic-example/tree/truffle-2019) tag.
+The original 2019 version, built with Truffle, Ganache and web3.js, is still in the [project history](https://github.com/santibianco/solidity-basic-example/tree/623b4877fd6b9e249ed9f49295171e7d5e7fde53).
 
 ## Author
 
