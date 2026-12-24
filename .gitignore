@@ -1,0 +1,15 @@
+# Compiler files
+cache/
+out/
+
+# Deployments to the local blockchain, and test runs of deploy scripts
+broadcast/*/31337/
+broadcast/**/dry-run/
+
+# Web page
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.*

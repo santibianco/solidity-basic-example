@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Solidity basic example</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>SimpleStorage</h1>
+      <p>One number, stored on your local blockchain.</p>
+
+      <dl>
+        <dt>Contract</dt>
+        <dd id="contract-address">–</dd>
+        <dt>Owner</dt>
+        <dd id="owner-address">–</dd>
+        <dt>Your account</dt>
+        <dd id="account-address">Not connected</dd>
+      </dl>
+
+      <section>
+        <h2>1. Read</h2>
+        <p>Reading is free and needs no wallet.</p>
+        <p>Stored number: <strong id="stored-amount">–</strong></p>
+        <button id="read-button" type="button">Read again</button>
+      </section>
+
+      <section>
+        <h2>2. Connect</h2>
+        <p>Let this page ask MetaMask to sign transactions.</p>
+        <button id="connect-button" type="button">Connect MetaMask</button>
+      </section>
+
+      <section>
+        <h2>3. Store</h2>
+        <p>Writing sends a transaction. Only the owner can do it.</p>
+        <form id="store-form">
+          <label for="new-amount">New number</label>
+          <input id="new-amount" inputmode="numeric" pattern="[0-9]+" title="A whole number, zero or more" required />
+          <button id="store-button" type="submit" disabled>Store</button>
+        </form>
+      </section>
+
+      <p id="status" role="status"></p>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
